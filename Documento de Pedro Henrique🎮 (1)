@@ -1,0 +1,309 @@
+const animals = [
+  // ANIMAIS VERDES
+  {
+    id: "1",
+    nomeComum: "Periquito-comum",
+    cor: "verde",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Aves",
+    ordem: "Psittaciformes",
+    genero: "Melopsittacus",
+    especie: "Melopsittacus undulatus",
+    imagem:"./public/periquito-comum.jpg",
+  },
+  {
+    id: "2",
+    nomeComum: "Iguana-verde",
+    cor: "verde",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Reptilia",
+    ordem: "Squamata",
+    genero: "Iguana",
+    especie: "Iguana iguana",
+    imagem: "./public/iguana-verde.jpg",
+  },
+  {
+    id: "3",
+    nomeComum: "Rã-verde-comum",
+    cor: "verde",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Amphibia",
+    ordem: "Anura",
+    genero: "Rana",
+    especie: "Rana temporaria",
+    imagem: "./public/ra-verde-comum.jpg",
+  },
+  {
+    id: "4",
+    nomeComum: "Arara militar",
+    cor: "verde",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Aves",
+    ordem: "Psittaciformes",
+    genero: "Ara",
+    especie: "Ara militaris",
+    imagem: "./public/arara-militar.jpg",
+  },
+  {
+    id: "5",
+    nomeComum: "Beija-flor-verde",
+    cor: "verde",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Aves",
+    ordem: "Apodiformes",
+    genero: "Chlorostilbon",
+    especie: "Chlorostilbon lucidus",
+    imagem: "./public/beija-flor-verde.jpg",
+  },
+
+  // ANIMAIS AMARELOS
+  {
+    id: "6",
+    nomeComum: "Canário-da-terra",
+    cor: "amarelo",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Aves",
+    ordem: "Passeriformes",
+    genero: "Sicalis",
+    especie: "Sicalis flaveola",
+    imagem: "./public/canario-da-terra.jpg",
+  },
+  {
+    id: "7",
+    nomeComum: "Estrela-do-mar-amarela",
+    cor: "amarelo",
+    reino: "Animalia",
+    filo: "Echinodermata",
+    classe: "Asteroidea",
+    ordem: "Valvatida",
+    genero: "Fromia",
+    especie: "Fromia elegans",
+    imagem: "./public/estrela-do-mar-amarela.jpg",
+  },
+  {
+    id: "8",
+    nomeComum: "Pica-pau-amarelo",
+    cor: "amarelo",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Aves",
+    ordem: "Piciformes",
+    genero: "Melanerpes",
+    especie: "Melanerpes carolinus",
+    imagem: "./public/pica-pau-amarelo.jpg",
+  },
+  {
+    id: "9",
+    nomeComum: "Peixe-palhaço (var. amarela)",
+    cor: "amarelo",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Actinopterygii",
+    ordem: "Perciformes",
+    genero: "Amphiprion",
+    especie: "Amphiprion ocellaris",
+    observacoes: "Variedade com coloração amarela predominante",
+    imagem: "./public/peixe-palhaco-amarelo.jpg",
+  },
+  {
+    id: "10",
+    nomeComum: "Borboleta-monarca (fase amarelada)",
+    cor: "amarelo",
+    reino: "Animalia",
+    filo: "Arthropoda",
+    classe: "Insecta",
+    ordem: "Lepidoptera",
+    genero: "Danaus",
+    especie: "Danaus plexippus",
+    observacoes: "Fase com coloração amarelada nas asas",
+    imagem: "./public/borboleta-monarca.jpg",
+  },
+
+  // ANIMAIS AZUIS
+  {
+    id: "11",
+    nomeComum: "Arara-azul",
+    cor: "azul",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Aves",
+    ordem: "Psittaciformes",
+    genero: "Anodorhynchus",
+    especie: "Anodorhynchus hyacinthinus",
+    imagem: "./public/arara-azul.jpg",
+  },
+  {
+    id: "12",
+    nomeComum: "Peixe-betta azul",
+    cor: "azul",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Actinopterygii",
+    ordem: "Anabantiformes",
+    genero: "Betta",
+    especie: "Betta splendens",
+    observacoes: "Variedade azul criada em cativeiro",
+    imagem: "./public/peixe-betta-azul.jpg",
+  },
+  {
+    id: "13",
+    nomeComum: "Borboleta Morpho",
+    cor: "azul",
+    reino: "Animalia",
+    filo: "Arthropoda",
+    classe: "Insecta",
+    ordem: "Lepidoptera",
+    genero: "Morpho",
+    especie: "Morpho menelaus",
+    imagem: "./public/borboleta-morpho.jpg",
+  },
+  {
+    id: "14",
+    nomeComum: "Sapo-azul-dardo",
+    cor: "azul",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Amphibia",
+    ordem: "Anura",
+    genero: "Dendrobates",
+    especie: "Dendrobates tinctorius",
+    observacoes: "Variedade azul, venenoso",
+    imagem: "./public/sapo-azul-dardo.jpg",
+  },
+  {
+    id: "15",
+    nomeComum: "Gaivota-prateada (juvenil azulado)",
+    cor: "azul",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Aves",
+    ordem: "Charadriiformes",
+    genero: "Larus",
+    especie: "Larus argentatus",
+    observacoes: "Plumagem juvenil com tom azulado",
+    imagem: "./public/gaivota-prateada.jpg",
+  },
+
+  // ANIMAIS VERMELHOS
+  {
+    id: "16",
+    nomeComum: "Cardeal-do-norte",
+    cor: "vermelho",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Aves",
+    ordem: "Passeriformes",
+    genero: "Cardinalis",
+    especie: "Cardinalis cardinalis",
+    imagem: "./public/cardeal-do-norte.jpg",
+  },
+  {
+    id: "17",
+    nomeComum: "Caranguejo-ermitão (var. vermelha)",
+    cor: "vermelho",
+    reino: "Animalia",
+    filo: "Arthropoda",
+    classe: "Malacostraca",
+    ordem: "Decapoda",
+    genero: "Coenobita",
+    especie: "Coenobita clypeatus",
+    observacoes: "Variedade com coloração avermelhada",
+    imagem: "./public/caranguejo-ermitao.jpg",
+  },
+  {
+    id: "18",
+    nomeComum: "Peixe-anjo vermelho",
+    cor: "vermelho",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Actinopterygii",
+    ordem: "Cichliformes",
+    genero: "Pterophyllum",
+    especie: "Pterophyllum scalare",
+    observacoes: "Variedade vermelha criada em cativeiro",
+    imagem: "./public/peixe-anjo-vermelho.jpg",
+  },
+  {
+    id: "19",
+    nomeComum: "Tucano-de-bico-arco-íris",
+    cor: "vermelho",
+    reino: "Animalia",
+    filo: "Chordata",
+    classe: "Aves",
+    ordem: "Piciformes",
+    genero: "Ramphastos",
+    especie: "Ramphastos sulfuratus",
+    observacoes: "Possui partes vermelhas e coloridas no bico e penas",
+    imagem: "./public/tucano-bico-arco-iris.jpg",
+  },
+  {
+    id: "20",
+    nomeComum: "Borboleta Heliconius (vermelha)",
+    cor: "vermelho",
+    reino: "Animalia",
+    filo: "Arthropoda",
+    classe: "Insecta",
+    ordem: "Lepidoptera",
+    genero: "Heliconius",
+    especie: "Heliconius erato",
+    imagem: "./public/borboleta-heliconius.jpg",
+  },
+];
+
+// 1) Usuário escolhe cor
+let corEscolhida = prompt("Digite uma cor: verde, amarelo, azul ou vermelho:");
+
+let filtrados = [];
+
+// WHILE para filtrar
+let i = 0;
+while (i < animals.length) {
+  if (animals[i].cor === corEscolhida) {
+    filtrados.push(animals[i]);
+  }
+  i++;
+}
+
+if (filtrados.length === 0) {
+  alert("Nenhum animal encontrado com essa cor.");
+} else {
+  let lista = "Animais da cor " + corEscolhida + ":\n\n";
+
+  // WHILE para montar lista
+  let j = 0;
+  while (j < filtrados.length) {
+    lista += (j + 1) + " - " + filtrados[j].nomeComum + "\n";
+    j++;
+  }
+
+  alert(lista);
+
+  // escolher animal
+  let escolha = Number(prompt("Escolha o número do animal:")) - 1;
+
+  let escolhido = filtrados[escolha];
+
+  if (!escolhido) {
+    alert("Opção inválida.");
+  } else {
+    let detalhes = "Informações do animal:\n\n";
+
+    // WHILE para percorrer chaves
+    let chaves = Object.keys(escolhido);
+    let k = 0;
+
+    while (k < chaves.length) {
+      let chave = chaves[k];
+      detalhes += chave + ": " + escolhido[chave] + "\n";
+      k++;
+    }
+
+    alert(detalhes);
+  }
+}
